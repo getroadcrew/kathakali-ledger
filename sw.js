@@ -2,7 +2,7 @@
    The page itself is fetched fresh whenever you're online (so updates show up
    straight away); the cached copy is only used when there's no connection.
    Google sign-in and Drive requests are never cached. */
-const CACHE = 'kathakali-ledger-v6';
+const CACHE = 'kathakali-ledger-v7';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const CACHEABLE_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdnjs.cloudflare.com'];
 
